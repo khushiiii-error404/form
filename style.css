@@ -1,0 +1,254 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f2efff, #fdf1f5 55%, #eef8ff);
+  color: #292642;
+  padding: 35px 16px;
+}
+
+.page {
+  width: 100%;
+  max-width: 760px;
+  margin: auto;
+}
+
+.form-card {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #ffffff;
+  border-radius: 24px;
+  padding: 38px 44px;
+  box-shadow: 0 18px 55px rgba(69, 51, 120, 0.12);
+}
+
+.top {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 15px;
+  border-radius: 15px;
+  color: white;
+  font-size: 25px;
+  background: linear-gradient(135deg, #7864e9, #b17be8);
+}
+
+.eyebrow {
+  color: #8875d9;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 9px;
+}
+
+h1 {
+  font-size: 30px;
+  letter-spacing: -0.8px;
+  margin-bottom: 9px;
+}
+
+.subtitle {
+  color: #858197;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+.field {
+  margin-bottom: 19px;
+}
+
+.field > label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #45415e;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #e5e2ef;
+  border-radius: 11px;
+  padding: 13px 14px;
+  font: inherit;
+  font-size: 13px;
+  color: #302d48;
+  background: #fcfbff;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #8b78e8;
+  box-shadow: 0 0 0 3px rgba(139, 120, 232, 0.12);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.radio-row {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.radio-option, .check-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #625e76;
+  font-size: 13px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+  accent-color: #7864e9;
+  width: 15px;
+  height: 15px;
+}
+
+.check-option {
+  align-items: flex-start;
+  margin: 3px 0 20px;
+  line-height: 1.5;
+}
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  padding: 15px;
+  color: white;
+  background: linear-gradient(100deg, #7460df, #a16fdf);
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(116, 96, 223, 0.22);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 11px 22px rgba(116, 96, 223, 0.3);
+}
+
+button span {
+  margin-left: 7px;
+  font-size: 18px;
+}
+
+.secure-note, .footer {
+  text-align: center;
+  color: #a09bad;
+  font-size: 11px;
+}
+
+.secure-note {
+  margin-top: 14px;
+}
+
+.footer {
+  margin: 18px 0 0;
+}
+
+.error {
+  color: #d34c70;
+  font-size: 12px;
+  margin: -10px 0 14px;
+}
+
+.result-card {
+  max-width: 650px;
+  margin: 35px auto;
+  padding: 38px;
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 18px 55px rgba(69, 51, 120, 0.12);
+}
+
+.success-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #16885d;
+  background: #e4f8ef;
+  font-size: 27px;
+  margin-bottom: 16px;
+}
+
+.result-card h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.result-card .subtitle {
+  margin-bottom: 25px;
+}
+
+.details {
+  border: 1px solid #eeeaf7;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.detail {
+  display: grid;
+  grid-template-columns: 145px 1fr;
+  gap: 12px;
+  padding: 13px 16px;
+  border-bottom: 1px solid #f0edf6;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.detail:last-child {
+  border-bottom: 0;
+}
+
+.detail strong {
+  color: #77718e;
+}
+
+.detail span {
+  color: #302d48;
+  overflow-wrap: anywhere;
+}
+
+.back-link {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background: #7864e9;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .form-card { padding: 28px 20px; }
+  .field-row { grid-template-columns: 1fr; gap: 0; }
+  h1 { font-size: 25px; }
+  .detail { grid-template-columns: 1fr; gap: 3px; }
+}
